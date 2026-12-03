@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-multi-take-audio"
+description = "Generate and audition multiple isolated stereo audio takes in a single MiniMax H3 pass in ComfyUI."
+version = "0.1.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Alex240z/ComfyUI-Multi-Take-Audio"
+
+[tool.comfy]
+PublisherId = "Alex240z"
+DisplayName = "ComfyUI Multi-Take Audio"
+Icon = ""
